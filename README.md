@@ -48,3 +48,9 @@
 | 水波纹加载动画 | SplashView 扩散圆加载效果 | [代码](https://github.com/wuxaye/DiyView/tree/master/app/src/main/java/com/xaye/diyview/netease/canvas/splash) |
 | 贝塞尔曲线 | 二/三阶曲线、多阶 de Casteljau、拖拽气泡 | [代码](https://github.com/wuxaye/DiyView/tree/master/app/src/main/java/com/xaye/diyview/netease/canvas/bezier) |
 | Path 测量（PathMeasure） | 路径长度/截取/nextContour，取点取切线驱动箭头沿圆周运动 | [代码](https://github.com/wuxaye/DiyView/tree/master/app/src/main/java/com/xaye/diyview/netease/canvas/pathmeasure) |
+
+## 事件分发
+
+| 示例 | 简介 | 代码 |
+|---|---|---|
+| 手写模拟事件分发 | 手写 Activity/ViewGroup/View 模拟分发、拦截与消费，含 TouchTarget 回收池；页面内嵌嵌套容器观察真实分发顺序 | [代码](https://github.com/wuxaye/DiyView/tree/master/app/src/main/java/com/xaye/diyview/netease/event) |

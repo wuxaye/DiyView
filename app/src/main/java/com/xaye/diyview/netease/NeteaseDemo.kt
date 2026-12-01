@@ -9,6 +9,7 @@ import com.xaye.diyview.netease.canvas.pathmeasure.CanvasPathMeasureActivity
 import com.xaye.diyview.netease.canvas.split.CanvasSplitActivity
 import com.xaye.diyview.netease.canvas.transform.CanvasSaveRestoreActivity
 import com.xaye.diyview.netease.canvas.transform.CanvasTransformActivity
+import com.xaye.diyview.netease.event.dispatch.EventDispatchActivity
 import com.xaye.diyview.netease.paint.colorfilter.ColorFilterActivity
 import com.xaye.diyview.netease.paint.colorfilter.ColorFilterViewActivity
 import com.xaye.diyview.netease.paint.xfermode.XfermodeEraserActivity
@@ -94,6 +95,12 @@ object NeteaseRegistry {
             title = "Path 测量（PathMeasure）",
             demos = listOf(
                 NeteaseDemo("Path 测量（PathMeasure）", CanvasPathMeasureActivity::class.java)
+            )
+        ),
+        NeteaseGroup(
+            title = "事件分发",
+            demos = listOf(
+                NeteaseDemo("手写模拟触摸事件分发", EventDispatchActivity::class.java)
             )
         )
     )
